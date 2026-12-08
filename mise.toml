@@ -1,3 +1,7 @@
+[settings]
+lockfile = true
+minimum_release_age = "7d"
+
 [tools]
 shfmt = "3.13.1"
 shellcheck = "0.11.0"
